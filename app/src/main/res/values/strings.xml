@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Call Blocker</string>
+    <string name="app_full_title">Call Blocker - Spam Shield</string>
+    <string name="app_description">Block unwanted calls, spam telemarketers, custom number prefixes, and private caller IDs effortlessly.</string>
+</resources>
