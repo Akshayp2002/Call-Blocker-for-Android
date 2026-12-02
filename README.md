@@ -3,6 +3,7 @@
 A modern, fast, and feature-rich Android call blocking application built with **Jetpack Compose**, **Material 3**, and Android's official **CallScreeningService** API.
 
 ---
+<img width="2912" height="1440" alt="Gemini_Generated_Image_xnn8alxnn8alxnn8" src="https://github.com/user-attachments/assets/0389113e-31ae-400b-be7f-fd836abebfa3" />
 
 ## 🌟 Key Features
 
